@@ -1,4 +1,4 @@
-# Kansas legislation scan — 2026-11-23
+# Kansas legislation scan — 2026-11-30
 
 Scan type: **Weekly (out of session)** · Tracked items: **343**
 
